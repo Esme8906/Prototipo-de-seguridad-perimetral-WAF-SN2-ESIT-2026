@@ -7,6 +7,7 @@
 **Política inicial (v1):** `waf-shield-policy`  
 **Fecha de las consultas iniciales:** 12 de noviembre de 2026 (UTC)  
 **Actualización de cierre:** 29/11/2026 (El Salvador), 30/11/2026 (UTC)  
+**Conciliación documental:** 01/12/2026  
 **Fecha límite de Kanban:** 19 de noviembre de 2026
 
 ## 1. Objetivo
@@ -145,7 +146,7 @@ resource.type="http_load_balancer" AND resource.labels.backend_service_name="waf
 
 ## 7. Recuperación y cierre técnico — 24 y 29 de noviembre de 2026
 
-Registro complementario basado en las salidas de Cloud Shell compartidas durante la recuperación. Las fechas nocturnas del 29/11 en El Salvador corresponden al 30/11 UTC. Las referencias E3-DG-25 en adelante son identificadores de evidencias pendientes de comprobar y publicar en el repositorio; no se presupone su disponibilidad pública.
+Registro complementario basado en las salidas de Cloud Shell compartidas durante la recuperación. Las fechas nocturnas del 29/11 en El Salvador corresponden al 30/11 UTC. Las referencias E3-DG-25 en adelante conservan sus identificadores históricos. El inventario del ZIP main(6) confirma 206 rutas PNG (160 contenidos únicos); las cuatro recuperaciones del 01/12 se mantienen pendientes de publicación.
 
 ### 7.1. Método de correlación
 
@@ -173,7 +174,7 @@ Texto legítimo documentado: «Solicito información sobre Ingeniería Informát
 | 24/11 22:46:40 | DG-REG-05A XSS URL | 403 | DENY 1000 | 942431 | `e1c18b60e19d4f7915c63c34d601e28e` | E3-DG-68A/B |
 | 24/11 22:48:38 | DG-REG-05B XSS JSON | 403 | DENY 1000 | 942431 | `904459453f691ae28f51a19c23e9496f` | E3-DG-69A/B |
 | 30/11 01:36:00 | DG-REG-07 IP no autorizada | 403 | DENY 2147483647 | — | `fac4f0dffc28269ae22ec66d232244ac` | E3-DG-77A/B, 78 |
-| 30/11 01:45:21 | healthcheck tras CHG-DG-03 | 200 | ACCEPT 2000 | — | `f9855b3cd074c9445767288aa678e789` | E3-DG-81A/B, 82 |
+| 30/11 01:45:21.273863 | healthcheck tras CHG-DG-03 | 200 | ACCEPT 2000 | — | `f9855b3cd074c9445767288aa678e789` | E3-DG-81A/B, 82 |
 
 DG-REG-02/03 corresponden al mismo POST legítimo de 7.2; no son dos solicitudes nuevas. DG-REG-08 es una comparación de configuración v1 (E3-DG-74 y 117), no un evento HTTP. Balance de criterios: 9/10 aprobados; DG-REG-06 (atribución independiente a XSS 1100) no demostrado. Los bloqueos XSS observados fueron atribuidos a SQLi 1000. El catálogo y la configuración de XSS se documentan en E3-DG-70–72, pero no sustituyen un evento DENY 1100.
 
@@ -209,11 +210,11 @@ Los dos últimos eventos tienen statusDetails denied_by_security_policy, backend
 
 ## 8. Resguardo e integridad de registros
 
-Los siguientes archivos se reportaron guardados en Cloud Shell durante las sesiones. Los hashes corresponden a los originales, no a copias anonimizadas. No se han vuelto a descargar ni recalcular para esta edición documental.
+Los siguientes archivos se reportaron guardados en Cloud Shell durante las sesiones. Los hashes corresponden a los originales, no a copias anonimizadas. El 01/12 se verificaron nuevamente en Cloud Shell los archivos E3-DG-52 y E3-DG-81, además del respaldo E3-DG-61. Los demás hashes se conservan como registros históricos; no se recalcularon en esta edición.
 
 | Archivo | SHA256 registrado | Evidencia |
 |---|---|---|
-| E3-DG-52_V05_Evento_Original_Cloud_Logging.json | `f49bee0ddecac7d2910e8b84d21bf9bae3f1b1d34ef192c467d7249e2fe1` | E3-DG-53 |
+| E3-DG-52_V05_Evento_Original_Cloud_Logging.json | `f49bee0ddecac7d2910e8b84d21bf9fb95abe3f1b1d34ef192c467d7249e2fe1` | E3-DG-53 |
 | E3-DG-58_V05_Evento_Reproducido_v2_Cloud_Logging.json | `b77e894aac387d803438e06511acf158e32ba5a3239e13eb30d7923487a7bf6f` | E3-DG-59 |
 | E3-DG-64_V05_Evento_Posterior_Refinamiento_v2_Cloud_Logging.json | `c3305b557312f275c147d5b6bea76199953206acd147938ca622340f42e84fea` | E3-DG-65 |
 | E3-DG_Regresion_Seguridad_Post_CHG-DG-02.json | `85fd974ae23677a1e27b21fda4a257e6ad38b56d378f75b47a87472c0e23d9dd` | E3-DG-73 |
@@ -231,3 +232,35 @@ Los eventos finales CHG-DG-06 se documentaron mediante salidas de consulta y cap
 - Verificar configuración y registros después de cada cambio; no asumir propagación instantánea ni un plazo fijo.
 - Mantener separado el entorno independiente de Mauricio. No atribuir sus resultados a las políticas oficiales v1/v2.
 - Pendientes: XSS independiente, commit exacto de Jhony, acceso autorizado para Fase 4, revisión del certificado autofirmado y publicación/verificación de evidencias. Actualizar Kanban con fecha real y enlaces después de publicar.
+
+## 10. Conciliación documental — 01/12/2026
+
+Las recuperaciones corresponden a archivos históricos conservados en Cloud Shell, no a nuevas solicitudes HTTP. Se mantienen las fechas originales de los eventos y la fecha real de recuperación.
+
+| Referencia histórica | Evidencia complementaria | Resultado |
+|---|---|---|
+| E3-DG-52 | [E3-DG-119](Evidencias/E3-DG-119_Recuperacion_Documental_Firma_SQLi_942260_V05.png) | Evento original V05, DENY 1000, firma 942260 |
+| E3-DG-61 | [E3-DG-120](Evidencias/E3-DG-120_Recuperacion_Documental_Respaldo_Pre_CHG-DG-02.png) | Respaldo previo al refinamiento |
+| E3-DG-82 | [E3-DG-121](Evidencias/E3-DG-121_Recuperacion_Documental_Evento_ACCEPT_Post_CHG-DG-03.png) | Evento ACCEPT 2000, GET health, HTTP 200 |
+| Integridad | [E3-DG-118](Evidencias/E3-DG-118_Verificacion_Integridad_Archivos_Recuperados.png) | Verificación SHA256 de los tres archivos |
+
+El respaldo `waf-shield-policy-v2-pre-CHG-DG-02-20261124.yaml` tiene SHA256 registrado `d6e860f8fe921f18e86e6438350f34bbf885234a37e699de4237f64e2a6caece`. No contiene configuración explícita de JSON Parsing. Se corrige la transcripción histórica del hash E3-DG-52 en el apartado 8, sin modificar el archivo original.
+
+El paquete privado contiene 164 imágenes únicas, incluidas las cuatro complementarias. Los cuatro enlaces anteriores son destinos previstos, no confirmación de publicación. La sanitización queda pospuesta; conservar originales en resguardo restringido.
+
+## 11. Continuidad hacia Fase 4 — Cierre y entrega final
+
+| Actividad pendiente | Evidencia o criterio de aceptación |
+|---|---|
+| Inventario previo al cambio | Configuración de backend, política, logging, DNS y TLS registrada antes de modificar recursos |
+| Entorno final propuesto | Correlación de solicitudes con `waf-shield-backend-final` y `waf-shield-policy-final`, únicamente después de autorización y despliegue |
+| XSS independiente | Evento DENY atribuido a la regla XSS propuesta de prioridad 900; repetir regresión SQLi y tráfico legítimo |
+| R-05 | Validación formal con Edwin y evidencia del caso legítimo |
+| Integración | Commit exacto de Jhony y digest del artefacto desplegado |
+| Acceso y TLS | Verificar hostname final, certificado, acceso directo y alcance de exposición; ALLOW predeterminado no implica acceso exclusivo del equipo |
+| Costos y retención | Medir volumen real de logs, retención y costos; justificar muestreo |
+| Rollback | Registrar configuración anterior y posterior, autorización y resultado de reversión si procede |
+
+Registrar cada evento nuevo con timestamp UTC, método, ruta, HTTP, backend, política, outcome, prioridad, firma cuando exista, statusDetails, trace e identificador de evidencia. Diferenciar respuesta de aplicación y rechazo perimetral. No publicar credenciales ni datos privados.
+
+CHG-F4-DG-01 permanece pendiente de autorización. No se incorporan resultados futuros a la matriz histórica de Fase 3. La regresión permanece en 9/10 y R-05 no se declara cerrado formalmente.
