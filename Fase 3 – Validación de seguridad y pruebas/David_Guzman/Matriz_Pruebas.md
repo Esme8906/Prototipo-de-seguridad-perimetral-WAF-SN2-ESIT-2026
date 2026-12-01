@@ -42,7 +42,7 @@ Comparar solicitudes legítimas y sospechosas enviadas por el balanceador HTTPS,
 - El certificado HTTPS es autofirmado; las pruebas `curl` utilizaron `-k` para omitir la validación de confianza del certificado. Esto **no** demuestra HTTPS con certificado público confiable.
 - Un HTTP 403 aislado no identifica la regla aplicada; la atribución se documenta separadamente en [Registro_Cloud_Logging.md](Registro_Cloud_Logging.md).
 - Las pruebas de acceso directo a Cloud Run pertenecen a evidencias previas de Fase 2; no se repitieron dentro de esta matriz de ocho casos de Fase 3.
-- Los enlaces relativos funcionarán una vez que los archivos PNG se suban a la carpeta `Evidencias/` con los nombres indicados.
+- Los 12 enlaces relativos históricos se verificaron contra las rutas originales de `main(6).zip`; no se modifican sus nombres. La revisión de privacidad permanece pospuesta.
 
 ## Estado administrativo
 
@@ -71,7 +71,7 @@ Comparar solicitudes legítimas y sospechosas enviadas por el balanceador HTTPS,
 
 ## Recuperación y cierre técnico — 24 y 29 de noviembre de 2026
 
-Las fechas de las pruebas nocturnas del 29/11 en El Salvador corresponden al 30/11 UTC. Los identificadores E3-DG indican evidencias de la bitácora; las nuevas capturas deben publicarse y verificarse antes del cierre documental. No se suman pruebas reutilizadas como ejecuciones nuevas.
+Las fechas de las pruebas nocturnas del 29/11 en El Salvador corresponden al 30/11 UTC. Los identificadores E3-DG indican evidencias de la bitácora; las capturas E3-DG-118–121 del 01/12 están pendientes de incorporación al repositorio. No se suman pruebas reutilizadas como ejecuciones nuevas.
 
 ### Falso positivo V-05 y refinamiento
 
@@ -136,4 +136,30 @@ Entre el primer intento y el reintento transcurrieron 8 min 7 s; no es una medic
 
 ## Estado de cierre
 
-Bloque técnico individual previsto completado el 29/11/2026 (hora local). Publicación de evidencias nuevas y cierre documental pendientes. R-05 requiere validación formal de QA; XSS 1100 independiente, commit exacto y mecanismo de acceso autorizado para Fase 4 siguen pendientes. El certificado autofirmado y los posibles costos de logging son limitaciones del prototipo. Los casos del entorno independiente de Mauricio no forman parte de estos balances.
+Bloque técnico individual previsto completado el 29/11/2026 (hora local). Recuperación documental realizada el 01/12/2026; publicación de las cuatro capturas complementarias, índice, sanitización y cierre documental pendientes. R-05 requiere validación formal de QA; XSS 1100 independiente, commit exacto y mecanismo de acceso autorizado para Fase 4 siguen pendientes. El certificado autofirmado y los posibles costos de logging son limitaciones del prototipo. Los casos del entorno independiente de Mauricio no forman parte de estos balances.
+
+## Conciliación documental — 1 de diciembre de 2026
+
+Se verificaron los hashes SHA256 de tres archivos históricos y se consultó su contenido sin repetir pruebas ni modificar GCP. Las capturas originales faltantes no se consideran localizadas; las siguientes referencias complementarias documentan su recuperación con fecha real del 01/12/2026.
+
+| Referencia histórica | Complemento pendiente de publicación | Resultado recuperado |
+|---|---|---|
+| E3-DG-52 | E3-DG-119 | POST /comments, 19/11, HTTP 403, v1, DENY 1000, firma 942260 |
+| E3-DG-61 | E3-DG-120 | Respaldo v2 anterior a CHG-DG-02, sin JSON Parsing explícito |
+| E3-DG-82 | E3-DG-121 | GET /healthcheck, 30/11 UTC, HTTP 200, v2, ACCEPT 2000 |
+| Integridad de los tres archivos | E3-DG-118 | Tres hashes SHA256 coincidentes |
+
+Estas referencias no representan ejecuciones nuevas ni incrementan los balances. El índice `Indice_Evidencias.md` se incorporará por separado. Las rutas originales de las imágenes se conservan; la sanitización se ha pospuesto y no se certifica su aptitud para publicación pública.
+
+## Continuidad hacia Fase 4 — Criterios de aceptación pendientes
+
+| Actividad | Criterio de aceptación | Estado al 01/12 |
+|---|---|---|
+| DG-REG-06 / F3-DG-16 | DENY atribuible a regla XSS independiente; conservar bloqueo SQLi en URL y JSON y POST legítimo 201 | Pendiente |
+| R-05 (QA) | Edwin valida formalmente la corrección antes/después en entorno autorizado | Pendiente |
+| Trazabilidad de Jhony | Commit exacto relacionado con digest, revisión y ruta | Pendiente |
+| Entorno final | Servicio independiente con digest v2 validado, política propia y pruebas de integración y regresión | Propuesto, no desplegado |
+| Acceso y TLS | IP reservada, DNS, certificado confiable y aislamiento efectivo verificados | Inventario inicial; TLS y aislamiento pendientes |
+| Operación | Evidencias de logging, costos, rollback y demo final | Pendiente |
+
+La línea base de Fase 2 y los resultados de Fase 3 se conservan como antecedentes, no como pruebas ejecutadas en el futuro entorno final. La IP reservada `34.160.56.213` y la resolución del hostname candidato `final.34.160.56.213.sslip.io` se verificaron en el inventario inicial de Fase 4; no constituyen un endpoint final operativo. CHG-F4-DG-01 sigue pendiente de autorización. Las nuevas pruebas se documentarán exclusivamente en Fase 4 con evidencias E4-DG y fechas reales. No se declara cierre grupal ni aprobación académica.
