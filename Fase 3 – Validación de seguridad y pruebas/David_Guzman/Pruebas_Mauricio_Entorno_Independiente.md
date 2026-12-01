@@ -2,11 +2,14 @@
 
 **Proyecto:** WAF Shield Cloud — SN-2 / ESIT  
 **Responsable de esta revisión:** David Guzmán — Infraestructura  
-**Corte:** 29/11/2026 (El Salvador; 30/11 UTC).
+**Corte técnico:** 29/11/2026 (El Salvador; 30/11 UTC).  
+**Actualización documental:** 01/12/2026.
 
 ## 1. Alcance y fuentes
 
 Revisión documental de `Fase 3 – Validación de seguridad y pruebas/Mauricio/README.md`, `comando gcloud.ps1`, en la copia `Prototipo-de-seguridad-perimetral-WAF-SN2-ESIT-2026-main(5).zip`. Se considera también la evaluación del tutor del 24/11/2026, apartado 8 (correcciones prioritarias). No se ejecutaron los scripts ni se consultó el sandbox en vivo.
+
+El 01/12 se contrastaron nuevamente el README y el script de Mauricio en la copia `main(6).zip`; se mantienen los resultados históricos y la advertencia sobre precedencia.
 
 El laboratorio local Nginx + ModSecurity y el sandbox `waf-shield-esit-sn2-2026` son independientes del proyecto oficial `proyecto-7-waf-shield-cloud`. No se desplegó la aplicación del sandbox en el entorno de David como parte de esta revisión. Los resultados siguientes son reportados por Mauricio, no pruebas nuevas de David.
 
@@ -67,3 +70,35 @@ Mauricio reporta desmantelamiento del sandbox y costo residual de $0.00/h. El sc
 ## 7. Estado de cierre
 
 Revisión documental completada. Diagnóstico del sandbox, inventario FinOps, cierre formal R-05 y validación independiente XSS pendientes según su responsable. No se realizaron cambios en GCP ni en archivos de Mauricio. Las referencias E3-DG corresponden al registro de David; la presencia de los archivos nuevos en GitHub deberá verificarse durante la publicación.
+
+## Conciliación documental — 01/12/2026
+
+Se verificaron los tres archivos históricos mediante SHA256 y se recuperó su contenido en Cloud Shell. Las capturas complementarias no sustituyen la fecha ni la captura original.
+
+| Referencia histórica | Evidencia complementaria |
+|---|---|
+| E3-DG-52 | [E3-DG-119](Evidencias/E3-DG-119_Recuperacion_Documental_Firma_SQLi_942260_V05.png) |
+| E3-DG-61 | [E3-DG-120](Evidencias/E3-DG-120_Recuperacion_Documental_Respaldo_Pre_CHG-DG-02.png) |
+| E3-DG-82 | [E3-DG-121](Evidencias/E3-DG-121_Recuperacion_Documental_Evento_ACCEPT_Post_CHG-DG-03.png) |
+| Integridad de los tres archivos | [E3-DG-118](Evidencias/E3-DG-118_Verificacion_Integridad_Archivos_Recuperados.png) |
+
+El paquete privado contiene 164 imágenes y un índice provisional. Las cuatro referencias complementarias son destinos previstos de publicación y no aparecen en el ZIP original main(6). La revisión visual de privacidad queda pospuesta; publicación definitiva, índice, bitácora y Kanban siguen pendientes. No se declara cierre formal R-05 ni validación independiente XSS.
+
+## 8. Continuidad hacia Fase 4 — criterios de integración
+
+La infraestructura oficial de Fase 2 y el cierre técnico individual de Fase 3 constituyen la línea base. El sandbox de Mauricio aporta resultados comparativos, no una certificación del entorno oficial ni autorización para reutilizar sus scripts.
+
+| Actividad | Responsable propuesto | Criterio de aceptación |
+|---|---|---|
+| Precedencia y rate limiting | Mauricio / David | Revisar el orden de evaluación; comprobar que el control volumétrico no omita la inspección SQLi/XSS. No trasladar automáticamente el umbral del sandbox. |
+| XSS independiente | David / Edwin | Evento DENY atribuible a la regla XSS; regresión SQLi y tráfico legítimo. |
+| V05 / R-05 | Edwin / David | Repetir comentario legítimo y conciliar cierre formal de QA. |
+| Integración de aplicación | Jhony / David | Confirmar commit exacto y digest del artefacto; conservar la correspondencia histórica de nueve archivos. |
+| Entorno final | David | Servicio, NEG, backend y política independientes; validar DNS, TLS, ingreso y rutas sin alterar v1/v2. |
+| FinOps | Mauricio / David | Inventarios separados, evidencia de eliminación del sandbox y costos del entorno oficial. |
+
+La propuesta oficial contempla XSS 900, SQLi 1000, JSON Parsing STANDARD y regla predeterminada ALLOW. Es una hipótesis de diseño sujeta a autorización y regresión, no una configuración ejecutada. ALLOW no garantiza acceso exclusivo del equipo; el hostname tampoco aísla por sí solo las rutas del balanceador compartido. El rate limiting del sandbox no forma parte de la configuración final propuesta actualmente.
+
+CHG-F4-DG-01 permanece pendiente de autorización. Las nuevas ejecuciones se registrarán con evidencias E4-DG, sin modificar los resultados históricos de Mauricio ni David. No se ejecutaron comandos ni se modificaron recursos durante esta actualización.
+
+Documentos relacionados: [README](README.md), [Matriz de pruebas](Matriz_Pruebas.md), [Análisis WAF](Analisis_Reglas_WAF.md), [Registro Cloud Logging](Registro_Cloud_Logging.md).
