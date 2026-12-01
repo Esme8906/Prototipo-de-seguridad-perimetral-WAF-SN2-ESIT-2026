@@ -124,3 +124,14 @@ La infraestructura implementada en Fase 2 y validada en Fase 3 constituye la lí
 | Operación y entrega | Arquitectura final, manual, rollback, costos, inventario, demo y evidencias de Fase 4 |
 
 El inventario inicial de Fase 4 confirmó la IP global reservada `34.160.56.213` y la resolución DNS del hostname candidato `final.34.160.56.213.sslip.io`. Este hostname todavía no constituye un acceso final operativo. El certificado existente vence el 06/12/2026 (hora local). El servicio propuesto `waf-shield-app-final` no se ha creado; CHG-F4-DG-01 permanece pendiente de autorización. Los cambios y pruebas nuevos se registrarán exclusivamente en Fase 4, con fechas reales y evidencias E4-DG independientes.
+
+
+## Complemento documental — 01/12/2026
+
+### Control presupuestario (FinOps)
+
+Al 01/12/2026, Google Cloud Billing Reports muestra $276.00 USD disponibles de $300.00 USD iniciales. El consumo acumulado es $24.00 USD (8%); queda el 92%. David confirma que WAF Shield Cloud es el único proyecto de la cuenta. El costo neto mostrado para el 1 de diciembre es $0.00, con beneficios aplicados; esto no implica infraestructura gratuita. La disponibilidad futura depende de la vigencia de los créditos. El desglose por servicio, vencimiento y proyección operativa quedan para Fase 4. Evidencia E3-DG-122, publicada según confirmación del estudiante el 01/12; no verificada independientemente en GitHub.
+
+[E3-DG-122](Evidencias/E3-DG-122_Control_Presupuestario_GCP.png)
+
+Inventario de archivos: [Índice de evidencias](Indice_Evidencias.md). La sanitización permanece pospuesta.

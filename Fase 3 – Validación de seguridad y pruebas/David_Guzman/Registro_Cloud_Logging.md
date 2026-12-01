@@ -264,3 +264,14 @@ El paquete privado contiene 164 imágenes únicas, incluidas las cuatro compleme
 Registrar cada evento nuevo con timestamp UTC, método, ruta, HTTP, backend, política, outcome, prioridad, firma cuando exista, statusDetails, trace e identificador de evidencia. Diferenciar respuesta de aplicación y rechazo perimetral. No publicar credenciales ni datos privados.
 
 CHG-F4-DG-01 permanece pendiente de autorización. No se incorporan resultados futuros a la matriz histórica de Fase 3. La regresión permanece en 9/10 y R-05 no se declara cerrado formalmente.
+
+
+## Complemento documental — 01/12/2026
+
+### Control presupuestario (FinOps)
+
+Al 01/12/2026, Google Cloud Billing Reports muestra $276.00 USD disponibles de $300.00 USD iniciales. El consumo acumulado es $24.00 USD (8%); queda el 92%. David confirma que WAF Shield Cloud es el único proyecto de la cuenta. El costo neto mostrado para el 1 de diciembre es $0.00, con beneficios aplicados; esto no implica infraestructura gratuita. La disponibilidad futura depende de la vigencia de los créditos. El desglose por servicio, vencimiento y proyección operativa quedan para Fase 4. Evidencia E3-DG-122, publicada según confirmación del estudiante el 01/12; no verificada independientemente en GitHub.
+
+[E3-DG-122](Evidencias/E3-DG-122_Control_Presupuestario_GCP.png)
+
+Inventario de archivos: [Índice de evidencias](Indice_Evidencias.md). La sanitización permanece pospuesta.

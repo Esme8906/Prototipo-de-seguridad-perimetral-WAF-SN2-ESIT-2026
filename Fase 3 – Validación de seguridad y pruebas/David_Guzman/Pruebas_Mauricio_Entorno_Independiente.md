@@ -102,3 +102,14 @@ La propuesta oficial contempla XSS 900, SQLi 1000, JSON Parsing STANDARD y regla
 CHG-F4-DG-01 permanece pendiente de autorización. Las nuevas ejecuciones se registrarán con evidencias E4-DG, sin modificar los resultados históricos de Mauricio ni David. No se ejecutaron comandos ni se modificaron recursos durante esta actualización.
 
 Documentos relacionados: [README](README.md), [Matriz de pruebas](Matriz_Pruebas.md), [Análisis WAF](Analisis_Reglas_WAF.md), [Registro Cloud Logging](Registro_Cloud_Logging.md).
+
+
+## Complemento documental — 01/12/2026
+
+### Control presupuestario (FinOps)
+
+Al 01/12/2026, Google Cloud Billing Reports muestra $276.00 USD disponibles de $300.00 USD iniciales. El consumo acumulado es $24.00 USD (8%); queda el 92%. David confirma que WAF Shield Cloud es el único proyecto de la cuenta. El costo neto mostrado para el 1 de diciembre es $0.00, con beneficios aplicados; esto no implica infraestructura gratuita. La disponibilidad futura depende de la vigencia de los créditos. El desglose por servicio, vencimiento y proyección operativa quedan para Fase 4. Evidencia E3-DG-122, publicada según confirmación del estudiante el 01/12; no verificada independientemente en GitHub.
+
+[E3-DG-122](Evidencias/E3-DG-122_Control_Presupuestario_GCP.png)
+
+Inventario de archivos: [Índice de evidencias](Indice_Evidencias.md). La sanitización permanece pospuesta.

@@ -163,3 +163,10 @@ Estas referencias no representan ejecuciones nuevas ni incrementan los balances.
 | Operación | Evidencias de logging, costos, rollback y demo final | Pendiente |
 
 La línea base de Fase 2 y los resultados de Fase 3 se conservan como antecedentes, no como pruebas ejecutadas en el futuro entorno final. La IP reservada `34.160.56.213` y la resolución del hostname candidato `final.34.160.56.213.sslip.io` se verificaron en el inventario inicial de Fase 4; no constituyen un endpoint final operativo. CHG-F4-DG-01 sigue pendiente de autorización. Las nuevas pruebas se documentarán exclusivamente en Fase 4 con evidencias E4-DG y fechas reales. No se declara cierre grupal ni aprobación académica.
+
+
+## Complemento documental — 01/12/2026
+
+La línea base financiera de Fase 4 es de $276.00 USD en créditos disponibles; véase [README](README.md) y [E3-DG-122](Evidencias/E3-DG-122_Control_Presupuestario_GCP.png). No constituye una prueba técnica adicional.
+
+Inventario de archivos: [Índice de evidencias](Indice_Evidencias.md). La sanitización permanece pospuesta.

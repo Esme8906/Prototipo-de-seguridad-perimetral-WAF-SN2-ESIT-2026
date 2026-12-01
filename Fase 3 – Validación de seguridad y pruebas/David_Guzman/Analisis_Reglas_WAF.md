@@ -204,3 +204,10 @@ La precedencia XSS 900 es una hipótesis de diseño, no un resultado demostrado.
 El inventario inicial de Fase 4 registró la IP reservada `34.160.56.213` y la resolución DNS de `final.34.160.56.213.sslip.io`. El hostname no está validado como acceso operativo. El certificado existente vence el 06/12/2026 (hora local). Se propone reutilizar el artefacto v2 validado en `waf-shield-app-final`, con `waf-shield-policy-final`, `waf-shield-neg-final` y `waf-shield-backend-final`. CHG-F4-DG-01 sigue pendiente de autorización; no se ha creado el servicio final. Los cambios nuevos se documentarán con evidencias E4-DG, sin alterar los resultados de Fase 3.
 
 **Estado:** cierre técnico individual al 29/11; recuperación documental al 01/12; publicación y validaciones pendientes según [README](README.md) y [Matriz de pruebas](Matriz_Pruebas.md).
+
+
+## Complemento documental — 01/12/2026
+
+La línea base financiera de Fase 4 es de $276.00 USD en créditos disponibles; véase [README](README.md) y [E3-DG-122](Evidencias/E3-DG-122_Control_Presupuestario_GCP.png). No constituye una prueba técnica adicional.
+
+Inventario de archivos: [Índice de evidencias](Indice_Evidencias.md). La sanitización permanece pospuesta.
