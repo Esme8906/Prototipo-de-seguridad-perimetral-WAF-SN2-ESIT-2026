@@ -1,1 +1,39 @@
-Carpeta de evidencias de Fase 4 para David_Guzman
+PROYECTO: WAF Shield Cloud – Implementación de Seguridad Perimetral para Aplicaciones en la Nube
+
+INSTITUCIÓN: ESIT
+EQUIPO: SN-2
+FASE: 4 – Cierre y entrega final
+INTEGRANTE: David Guzmán
+ROL: Ingeniero de Infraestructura Jr.
+FECHA DE ACTUALIZACIÓN: 04/12/2026
+FECHA DE ENTREGA FINAL: 06/12/2026
+
+RESPONSABILIDADES:
+- Refinamiento y validación de Cloud Armor WAF V2.
+- Gestión y control de autorizaciones temporales por IP.
+- Validación de HTTPS, conectividad y enrutamiento.
+- Revisión y complemento de scripts de infraestructura.
+- Verificación de la arquitectura desplegada en Google Cloud.
+- Correlación de pruebas con registros de Cloud Logging.
+- Apoyo técnico en la validación de R-05.
+- Consolidación de documentación y evidencias técnicas.
+- Verificación de integridad mediante SHA256.
+
+ESTADO ACTUAL:
+- Consolidación individual R3: 100%.
+- Controles de infraestructura: 34.
+- Controles aprobados: 27.
+- Controles parciales: 2.
+- Controles pendientes: 5.
+- QA formal y cierre definitivo de R-05: pendientes.
+
+DOCUMENTACIÓN PRINCIPAL:
+- README.md
+- Bitácora individual de Fase 4.
+- Matriz de validaciones de infraestructura.
+- Configuraciones WAF.
+- Scripts revisados.
+- Evidencias técnicas y manifiestos SHA256.
+
+NOTA:
+Los aportes individuales y colaborativos se encuentran identificados en la documentación correspondiente. Las validaciones individuales de infraestructura no sustituyen la aprobación formal de QA.
