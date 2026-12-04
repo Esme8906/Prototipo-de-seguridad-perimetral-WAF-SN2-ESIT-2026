@@ -1,0 +1,27 @@
+{
+  "total_registros": 29,
+  "resultados": [
+    {
+      "resultado": "ACCEPT",
+      "cantidad": 26
+    },
+    {
+      "resultado": "DENY",
+      "cantidad": 3
+    }
+  ],
+  "decisiones_por_prioridad": [
+    {
+      "prioridad": 900,
+      "cantidad": 1
+    },
+    {
+      "prioridad": 1000,
+      "cantidad": 2
+    },
+    {
+      "prioridad": 2100,
+      "cantidad": 26
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "waf-shield-policy-v2",
+  "fingerprint": "Ox4DooRg9cY=",
+  "jsonParsing": "STANDARD",
+  "reglas": [
+    {
+      "priority": 900,
+      "action": "deny(403)",
+      "preview": false
+    },
+    {
+      "priority": 1000,
+      "action": "deny(403)",
+      "preview": false
+    },
+    {
+      "priority": 1100,
+      "action": "deny(403)",
+      "preview": false
+    },
+    {
+      "priority": 2000,
+      "action": "allow",
+      "preview": false
+    },
+    {
+      "priority": 2147483647,
+      "action": "deny(403)",
+      "preview": false
+    }
+  ]
+}

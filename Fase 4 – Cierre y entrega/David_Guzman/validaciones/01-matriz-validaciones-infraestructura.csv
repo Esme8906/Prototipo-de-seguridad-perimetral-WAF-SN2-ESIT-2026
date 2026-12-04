@@ -1,0 +1,35 @@
+ID,Componente,Validacion,Resultado,Estado,Tipo
+INF01,Repositorio,Integridad ZIP actualizado,SHA256 correcto,PASS,Actual
+INF02,Repositorio,Extraccion Fase 4,17 archivos,PASS,Actual
+INF03,Scripts,Comparacion originales Mauricio,3 de 3 identicos,PASS,Actual
+INF04,Scripts,Integridad scripts revisados,2 de 2 verificados,PASS,Actual
+INF05,Respaldos,Integridad paquete R2,SHA256 correcto,PASS,Actual
+INF06,Infraestructura,Integridad respaldos historicos,9 de 9 verificados,PASS,Actual
+INF07,TLS,Validacion certificado y HTTPS,Validacion exitosa,PASS,Historico
+INF08,Cloud Run,Restriccion de ingreso,Verificada previamente,PASS,Historico
+INF09,WAF V2,Estado de prioridades,5 reglas esperadas,PASS,Actual
+INF10,WAF V2,Fingerprint,Ox4DooRg9cY= posterior al retiro P2100,PASS,Actual
+INF11,WAF V2,Proteccion XSS P900,Bloqueo registrado,PASS,Historico
+INF12,WAF V2,Proteccion SQLi P1000,2 bloqueos registrados,PARCIAL,Historico
+INF13,WAF V2,Acceso temporal Jhony,26 decisiones ACCEPT,PASS,Historico
+INF14,WAF V2,Retiro P2100,Regla ausente,PASS,Actual
+INF15,WAF V2,Restauracion configuracion,Comparacion previa y posterior correcta,PASS,Historico
+INF16,WAF V2,Default DENY,HTTP 403 confirmado,PASS,Historico
+INF17,Aplicacion,POST comments legitimo,HTTP 201 observado,PASS,Historico
+INF18,Evidencias,Integridad registros Jhony,9 de 9 verificados,PASS,Actual
+INF19,Evidencias,Integridad evidencias resumidas,3 de 3 verificados,PASS,Actual
+INF20,Documentacion,README individual,SHA256 correcto,PASS,Actual
+INF21,WAF V1,Comparacion final independiente,Por ejecutar,PENDIENTE,Cierre
+INF22,Cloud Run,Verificacion final de infraestructura,Revision V2 Ready e imagen verificada,PASS,Actual
+INF23,IAM,Revision permisos temporales,Por ejecutar,PENDIENTE,Cierre
+INF24,WAF V2,Refinamiento R05,Reproduccion individual HTTP 201; QA pendiente,PARCIAL,Cierre
+INF25,QA,Reprueba formal Edwin,Sin resultado confirmado,PENDIENTE,Cierre
+INF26,WAF V2,Retiro P2000,Pendiente de finalizar QA,PENDIENTE,Cierre
+INF27,R05,Cierre falso positivo,Sin evidencia formal de cierre,PENDIENTE,Cierre
+INF28,Cloud Run,Comparacion codigo e imagen,7 archivos funcionales identicos,PASS,Actual
+INF29,Aplicacion,Pruebas unitarias,6 de 6 exitosas,PASS,Actual
+INF30,WAF V2,Healthcheck individual,HTTP 200 P2100 ACCEPT,PASS,Actual
+INF31,WAF V2,Comentario legitimo individual,HTTP 201 P2100 ACCEPT,PASS,Actual
+INF32,WAF V2,Retiro acceso temporal David,P2100 ausente y cinco reglas restauradas,PASS,Actual
+INF33,WAF V2,Default DENY post retiro,HTTP 403 P2147483647 DENY,PASS,Actual
+INF34,Documentacion,Bitacora actualizada R3,Integridad SHA256 y estructura DOCX verificadas; sin relaciones externas ni coincidencias sensibles en patrones evaluados; imagen institucional confirmada,PASS,Actual

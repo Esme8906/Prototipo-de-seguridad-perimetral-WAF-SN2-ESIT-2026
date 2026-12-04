@@ -1,0 +1,29 @@
+[
+  {
+    "fecha": "2026-12-04T19:03:53.274721Z",
+    "metodo": "GET",
+    "http": 200,
+    "politica": "waf-shield-policy-v2",
+    "prioridad": 2100,
+    "resultado": "ACCEPT",
+    "detalle": "response_sent_by_backend"
+  },
+  {
+    "fecha": "2026-12-04T19:08:09.108360Z",
+    "metodo": "POST",
+    "http": 201,
+    "politica": "waf-shield-policy-v2",
+    "prioridad": 2100,
+    "resultado": "ACCEPT",
+    "detalle": "response_sent_by_backend"
+  },
+  {
+    "fecha": "2026-12-04T21:27:13.643477Z",
+    "metodo": "GET",
+    "http": 403,
+    "politica": "waf-shield-policy-v2",
+    "prioridad": 2147483647,
+    "resultado": "DENY",
+    "detalle": "denied_by_security_policy"
+  }
+]
