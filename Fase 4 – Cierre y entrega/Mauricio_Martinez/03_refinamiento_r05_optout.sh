@@ -1,16 +1,22 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # ==============================================================================
 # SCRIPT 03: REFINAMIENTO R-05 (OPT-OUT FIRMAS SQLI EN /comments)
 # Autor: Mauricio Martinez | Ejecucion: David Guzman | Validacion QA: Edwin Gomez
 # Proyecto: proyecto-7-waf-shield-cloud | Politica: waf-shield-policy-v2
 # ==============================================================================
 
-set -e
+set -euo pipefail
 
 PROJECT="proyecto-7-waf-shield-cloud"
 POLICY="waf-shield-policy-v2"
+BACKUP_FILE="backup_${POLICY}_antes_r05_$(date +%Y%m%d_%H%M%S).yaml"
 
-echo "1. Actualizando Regla P1000 (SQLi) con opt_out_rule_ids para firmas 942260, 942340 y 942431..."
+echo "1. Exportando respaldo de seguridad de $POLICY para rollback ($BACKUP_FILE)..."
+gcloud compute security-policies export "$POLICY" \
+    --project="$PROJECT" \
+    --file-name="$BACKUP_FILE"
+
+echo "2. Actualizando Regla P1000 (SQLi) con opt_out_rule_ids para firmas 942260, 942340 y 942431..."
 gcloud compute security-policies rules update 1000 \
     --project="$PROJECT" \
     --security-policy="$POLICY" \
@@ -18,9 +24,9 @@ gcloud compute security-policies rules update 1000 \
     --action=deny-403 \
     --description="Proteccion SQLi OWASP CRS 3.3 (Opt-out 942260, 942340, 942431 por FP R-05)"
 
-echo "2. Verificando expresion activa en la politica waf-shield-policy-v2..."
+echo "3. Verificando expresion activa en la politica $POLICY..."
 gcloud compute security-policies describe "$POLICY" \
     --project="$PROJECT" \
     --format="table(rules.priority, rules.action, rules.match.expr.expression, rules.description)"
 
-echo "Listo. Edwin puede ejecutar la comprobacion final de R-05 desde la IP DE Edwin."
+echo "Listo. Regla P1000 refinada con respaldo previo. Se puede ejecutar la validacion R-05 desde QA Gateway (35.254.100.4)."
