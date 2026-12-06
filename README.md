@@ -33,6 +33,7 @@ Para el desarrollo de este prototipo y de acuerdo con el análisis técnico del 
 - Fase 1 – Análisis del entorno, riesgos y diseño de la solución
 - Fase 2 – Implementación y Configuración del WAF
 - Fase 3 – Validación de seguridad, pruebas de tráfico y refinamiento
+- - Fase 4 – Cierre y entrega (`David_Guzman`, `Edwin_Gomez`, `Jhony_Jimenez`, `Julissa_Giron`, `Mauricio_Martinez`) 
 
 ## 6. Avances por fase
 
@@ -52,6 +53,12 @@ Se ejecutaron pruebas controladas de tráfico legítimo y malicioso, verificacio
 Entre los hallazgos y límites documentados en esta fase se encuentran: el bloqueo de solicitudes legítimas en `POST /comments` por la regla SQLi de prioridad `1000` (posible falso positivo en `V-05`), la atribución secuencial que impidió demostrar de forma independiente la regla XSS de prioridad `1100`, el bloqueo del refinamiento `R-05` por restricciones de permisos IAM (`compute.securityPolicies.update`) y el ajuste autorizado de la regla prioridad `2000` en `waf-shield-policy-v2` para la IP `34.75.169.185/32`.
 
 Las bitácoras individuales, la bitácora grupal, la matriz QA OWASP 2025 y las evidencias están disponibles en la [Carpeta de Fase 3](https://github.com/Esme8906/Prototipo-de-seguridad-perimetral-WAF-SN2-ESIT-2026/tree/main/Fase%203%20%E2%80%93%20Validaci%C3%B3n%20de%20seguridad%20y%20pruebas). 
+
+Fase 4 – Cierre, documentación y entrega profesional
+Se completó el cierre técnico y documental del proyecto al 6 de diciembre de 2026 manteniendo separados los entornos oficial v1, pruebas v2-test (`waf-shield-policy-v2`), sandbox aislado (`waf-shield-esit-sn2-2026`) y entorno local. Se calibró la regla `P1000` en `waf-shield-policy-v2` mediante cuatro exclusiones puntuales (`opt_out_rule_ids`: `942260`, `942340`, `942431`, `942432`), confirmándose la respuesta `HTTP 201` en solicitudes legítimas de `POST /comments` y el bloqueo `HTTP 403` en regresión SQLi (`942180`) y validación XSS (`P900`), con caso borde residual documentado en firma `942440`.
+Asimismo, se habilitó la VM `waf-shield-qa-gateway` vía IAP con regla `P2050` y retiro de `P2100`, se validó el flujo en `https://v2-test.waf-shield.test` (`401`/`200` en login, `200` en `/search`, `201` en `/comments`, `403` de aplicación en `/admin` y `403` del WAF ante `<script>alert(1)</script>`) con código fuente limpio sin `node_modules` ni rutas `C:/Users`, se comprobaron experimentos de precedencia y mitigación de tráfico externo en el sandbox (destruido con inventario en `Listed 0 items` y facturación oficial auditada en `$0.00` / `billingEnabled: false`), y se actualizaron la matriz QA de cierre, las bitácoras individuales, la bitácora grupal y el informe final.
+
+Carpeta de Fase 4 (Cierre y entrega): https://github.com/Esme8906/Prototipo-de-seguridad-perimetral-WAF-SN2-ESIT-2026/tree/main/Fase%204%20%E2%80%93%20Cierre%20y%20entrega 
 
 ## 7. Enlaces de Interés
 - Tablero de Gestión (GitHub Projects): https://github.com/users/Esme8906/projects/2
