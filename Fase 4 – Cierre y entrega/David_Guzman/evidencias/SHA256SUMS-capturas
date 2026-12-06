@@ -1,0 +1,13 @@
+dfdcc8e64366e69b4e1b8e0e147338b788b7293eae193e224cdd6ca45465e7e9  INDICE-EVIDENCIAS.md
+e4062f8d07556d9812796c6e6ae0a99ce361dcf123f463fdc870dd146547dfa8  capturas/02-https-conectividad/E4-DG-24_Validacion_Conexion_TLS_Nuevo_Certificado.png
+7479e9030307c5a9e6d8698a63aaa5edeafa4540fd960d21a8f8b2a0a025c99f  capturas/02-https-conectividad/E4-DG-27_Regresion_HTTPS_Acceso_Portal_WAF_v1.png
+16e9cb4e330d26572b138da19a5db40c5a3ad51eab656af1af558a2f33e48e4a  capturas/03-cloud-armor/E4-DG-55C-17-Comparacion-Reglas-Originales-Finales.png
+248a86b545b71dfe7a59dbcec3231b1ac082c5429986bb031d1b9dfb41c09c37  capturas/04-control-acceso-ip/E4-DG-55C-18-Default-Deny-Post-Retiro-David.png
+de2c7b46d6b03c917db2d8bf32eb0da1779d437d4b22536a80cf7e54f607238e  capturas/05-cloud-run/E4-DG-53H-Consolidacion-Identidad-Despliegue.png
+b4576037a4fcb3bad9350391fc63b40105c478c010743e72d58a0df90369c594  capturas/06-validacion-r05/E4-DG-49C-05F-Evidencias-Individuales-David.png
+f22cb3909a5d7e4dd49de9e4c4821ef9a86e8f9fa53581bae6c75ab08c4c0e7d  capturas/06-validacion-r05/E4-DG-55C-15-Reproduccion-R05-Comentario-Legitimo.png
+76c97f7d606d9ec2000c0ec9b077c2628b2f6feb1ff7e3f486a6bb6b0f6c7c30  capturas/07-cloud-logging/E4-DG-55C-19-Cloud-Logging-Default-Deny-Post-Retiro.png
+a3baa6c4bb4fd279e38a54916fb845aaac11319d0a59b45ae899acd4f6543008  capturas/08-integridad-sha256/E4-DG-49C-08D-Validacion-Relaciones-Externas-R3.png
+ae637ea8e9d0e3584f75e6acbd62b979271fc5b827189e34aa079dc67e7c275c  capturas/08-integridad-sha256/E4-DG-55C-20D-Verificacion-Final-SHA256.png
+26fb2edcb87f16b0844f349242bed1566ec6e73a542f28c3ca393ea08ef2b1a4  capturas/09-publicacion-github/E4-DG-50D-02-Publicacion-Diagrama-Arquitectura.png
+812dc30c51065e611d0e18f17f66e9d0c16d548aa372745f19c0b20521edd555  capturas/10-permisos-iam/E4-DG-06_Verificacion_Rol_Personalizado_WAF.png

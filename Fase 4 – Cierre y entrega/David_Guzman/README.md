@@ -1,180 +1,103 @@
-# WAF Shield Cloud - SN2 - Fase 4
+# WAF Shield Cloud — Fase 4: Cierre y entrega final
 
-## Identificacion
+## Información general
 
-- Integrante: David Guzman
-- Rol: Ingeniero de Infraestructura Jr.
-- Equipo: SN-2
-- Fase: Cierre y entrega final
-- Fecha de actualizacion: 04/12/2026
-- Estado: Consolidacion individual R3 - QA formal pendiente
+| Campo | Descripción |
+|---|---|
+| Proyecto | WAF Shield Cloud – Implementación de Seguridad Perimetral para Aplicaciones en la Nube |
+| Equipo | SN-2 |
+| Institución | ESIT |
+| Integrante | David Guzmán |
+| Rol | Ingeniero de Infraestructura Jr. |
+| Fase | 4 – Cierre y entrega final |
+| Versión | R4-FINAL-QA |
+| Corte de información | 5 de diciembre de 2026 |
 
-## 1. Objetivo
+## Objetivo de mi participación
 
-Consolidar, verificar y documentar la infraestructura
-del prototipo de seguridad perimetral WAF Shield Cloud,
-garantizando la trazabilidad de las configuraciones,
-los respaldos y las evidencias tecnicas.
+Mi participación durante la Fase 4 estuvo orientada a consolidar la infraestructura del prototipo, verificar la conectividad segura, implementar los ajustes de seguridad acordados con el equipo y documentar la arquitectura final y los resultados técnicos obtenidos.
 
-## 2. Contribuciones individuales
+## Principales aportes realizados
 
-- Verificacion de la arquitectura en Google Cloud.
-- Validacion de HTTPS y certificados TLS.
-- Revision de la conectividad y restricciones de ingreso.
-- Verificacion del balanceador y backend V2.
-- Complementacion de los scripts de Mauricio Martinez.
-- Incorporacion de controles de respaldo e integridad.
-- Incorporacion de controles previos y posteriores.
-- Validacion y correlacion de registros de Cloud Logging.
-- Administracion de accesos temporales para pruebas.
-- Verificacion de la restauracion de la politica WAF.
-- Consolidacion de evidencias y respaldos.
-- Verificacion SHA256 de los archivos de entrega.
+- Verificación de la arquitectura de infraestructura en Google Cloud Platform.
+- Validación de conectividad HTTPS y certificados TLS.
+- Verificación de la relación entre la aplicación, Artifact Registry, Cloud Run y la revisión asociada a v2-test.
+- Configuración y validación del control de acceso mediante Cloud Armor.
+- Implementación de los ajustes de refinamiento R05 desarrollados en coordinación con el responsable de seguridad.
+- Implementación de QA Gateway como entorno controlado de validación.
+- Configuración de acceso mediante IAP y OS Login.
+- Configuración de restricciones de ingreso y egreso de QA Gateway.
+- Instalación y validación de herramientas de mantenimiento y automatización de pruebas.
+- Ejecución de pruebas técnicas de conectividad, acceso autorizado, solicitudes legítimas y bloqueo de solicitudes maliciosas.
+- Correlación de resultados técnicos mediante Cloud Logging.
+- Consolidación de la arquitectura, bitácora, tarjeta Kanban y matriz de validaciones.
+- Recuperación y organización de evidencias técnicas con mecanismos de integridad SHA256.
 
-## 3. Scripts complementados
+## Resultados técnicos
 
-Los scripts revisados derivan de los aportes originales
-de Mauricio Martinez. Se conserva la autoria original
-y se documentan las complementaciones de infraestructura.
+| Validación | Resultado documentado |
+|---|---|
+| Conectividad HTTPS | Satisfactoria |
+| Acceso autorizado desde QA Gateway | Satisfactorio |
+| Solicitud legítima de comentario | HTTP 201 |
+| Bloqueo SQLi | HTTP 403 |
+| Bloqueo XSS | HTTP 403 |
+| Refinamiento R05 | Cuatro exclusiones implementadas en P1000 |
+| Acceso no autorizado | HTTP 403 en las pruebas documentadas |
+| Validación formal QA | Cierre comunicado por el responsable de QA |
+| Caso borde R05 asociado a 942440 | Limitación residual documentada |
 
-### 01_refinamiento_waf_v2_rev_dg.sh
+Los resultados corresponden a las pruebas realizadas durante el proyecto y no representan una certificación integral de seguridad.
 
-Incluye controles de autorizacion, respaldos,
-verificacion del estado previo y posterior,
-y registro de fallos parciales.
+## Organización de la entrega
 
-### 02_validacion_qa_r05_rev_dg.sh
+| Directorio | Contenido |
+|---|---|
+| documentacion/ | Bitácora individual final |
+| kanban/ | Tarjeta Kanban final en formatos Markdown y PNG |
+| arquitectura/ | Arquitectura técnica y diagrama de infraestructura |
+| validacion/ | Matriz y resumen de validaciones |
+| evidencias/ | Capturas seleccionadas para publicación e índice documental |
 
-Incluye validacion TLS, captura de resultados HTTP,
-correlacion con Cloud Logging y clasificacion
-de resultados de QA.
+El documento de arquitectura FINAL-QA prevalece sobre el diagrama gráfico anterior para interpretar el estado final de las validaciones.
 
-Estas versiones corresponden al estado anterior
-al nuevo refinamiento R-05 del 4 de diciembre.
+Los scripts de infraestructura publicados previamente en la entrega R3 se mantienen como antecedentes de implementación.
 
-No ejecutar automaticamente los scripts.
+## Participación colaborativa
 
-## 4. Resultados verificados
+La implementación y validación del prototipo fue un trabajo conjunto del equipo SN-2.
 
-- Despliegue de P900 y P2000 en WAF V2.
-- Conservacion de P1000 y P1100.
-- Validacion historica de HTTPS.
-- 26 pruebas simuladas de componentes exitosas.
-- 26 pruebas simuladas de regresion exitosas.
-- 29 registros de pruebas funcionales de Jhony.
-- 26 decisiones ACCEPT.
-- 3 decisiones DENY.
-- Retiro de la autorizacion temporal P2100.
-- Restauracion verificada de la configuracion V2.
-- Default DENY confirmado mediante HTTP 403.
-- Integridad SHA256 de los respaldos verificada.
+- David Guzmán: infraestructura, implementación de ajustes acordados, conectividad, QA Gateway y documentación técnica individual.
+- Mauricio Martínez: refinamiento de seguridad, desarrollo de scripts y validaciones asociadas al ajuste R05.
+- Edwin Gómez: validación formal QA y consolidación de sus resultados.
+- Jhony: desarrollo de la aplicación y validaciones funcionales correspondientes.
 
-Las pruebas simuladas no equivalen a la ejecucion
-formal de la matriz QA de Edwin Gomez.
+Las contribuciones de otros integrantes se reconocen como trabajo colaborativo y no se presentan como actividades de autoría individual.
 
-### Validaciones individuales del 4 de diciembre
+## Alcance y limitaciones
 
-- GET /healthcheck: HTTP 200, P2100, ACCEPT.
-- POST /comments legitimo: HTTP 201, P2100, ACCEPT.
-- Retiro de la autorizacion temporal individual P2100.
-- GET /healthcheck posterior al retiro: HTTP 403.
-- Default DENY confirmado por prioridad 2147483647.
-- Comparacion de las cinco reglas originales: PASS.
-- Integridad de evidencias de acceso: 12 de 12.
-- Correlacion de resultados mediante Cloud Logging.
+- El certificado TLS utilizado corresponde al entorno del prototipo.
+- El refinamiento R05 no implica la eliminación de todos los posibles falsos positivos.
+- El caso borde asociado a la firma 942440 permanece documentado.
+- El cierre formal QA fue comunicado por su responsable. No todas las pruebas reportadas cuentan con evidencia contemporánea corroborada independientemente en mi entrega.
+- Los registros técnicos originales y las evidencias privadas se conservan fuera del repositorio público.
+- La consolidación documental incluye verificaciones de integridad de las fuentes recuperadas, sin constituir una auditoría exhaustiva de todos los manifiestos históricos.
+- El cierre individual no implica la ejecución de actividades pendientes correspondientes a otros integrantes.
 
-Estas pruebas constituyen validaciones individuales
-de infraestructura y no sustituyen el QA formal.
+## Integridad documental
 
-## 5. Estado de infraestructura
+El archivo SHA256SUMS-FINAL contiene los hashes de los archivos seleccionados para esta entrega.
 
-Fecha de consulta: 04/12/2026.
+Para verificar su integridad desde el directorio raíz de la entrega:
 
-Politica: waf-shield-policy-v2
+`sha256sum -c SHA256SUMS-FINAL`
 
-Fingerprint: Ox4DooRg9cY=
+## Cierre individual
 
-| Prioridad | Funcion | Accion |
-| --- | --- | --- |
-| 900 | Proteccion XSS | DENY 403 |
-| 1000 | Proteccion SQLi | DENY 403 |
-| 1100 | Proteccion XSS | DENY 403 |
-| 2000 | Acceso temporal QA | ALLOW |
-| 2147483647 | Bloqueo por defecto | DENY 403 |
+Con esta entrega consolido las actividades de infraestructura ejecutadas durante la Fase 4, los resultados técnicos obtenidos, las evidencias disponibles y las limitaciones identificadas.
 
-La regla temporal P2100 permanece ausente.
+**Estado: cierre documental individual de las actividades ejecutadas.**
 
-### Verificacion de Cloud Run
-
-- Revision V2: waf-shield-app-00002-vxt.
-- Estado de revision: Ready.
-- Restriccion de ingreso mediante balanceador.
-- Imagen verificada mediante digest SHA256.
-- Siete archivos funcionales identicos al codigo fuente.
-- Seis pruebas unitarias de aplicacion exitosas.
-- No fue necesario redesplegar la aplicacion.
-
-La aplicacion corresponde al aporte de Jhony.
-Mi contribucion fue verificar su despliegue,
-integridad y funcionamiento en infraestructura.
-
-## 6. Organizacion de archivos
-
-- scripts/: complementaciones de infraestructura.
-- configuraciones/: resumen del estado WAF.
-- evidencias/: resultados tecnicos derivados.
-- validaciones/: resultados y matrices de validacion.
-- documentacion/: bitacora y documentos tecnicos.
-
-Los registros completos y respaldos internos
-se conservan separadamente en Cloud Shell.
-
-## 7. Verificacion de integridad
-
-Desde el directorio principal de los aportes:
-
-    sha256sum -c SHA256SUMS-evidencias
-
-Para verificar los scripts:
-
-    cd scripts
-    sha256sum -c SHA256SUMS
-
-## 8. Actividades pendientes
-
-- Confirmar el alcance del refinamiento R-05.
-- Determinar con QA si R05 requiere refinamiento adicional.
-- Actualizar la expectativa HTTP 201 de QA02.
-- Completar la reprueba formal de Edwin Gomez.
-- Confirmar el cierre de R-05.
-- Retirar las autorizaciones temporales restantes.
-- Revisar los permisos IAM temporales.
-- Completar verificaciones finales de V1 e IAM.
-- Validar la vigencia final del contenido de la bitacora R3 y su correspondencia con las evidencias tecnicas.
-- Publicar los aportes definitivos en GitHub.
-
-## 9. Limitaciones
-
-Los resultados funcionales historicos no constituyen
-el cierre formal de R-05.
-
-La distribucion ACCEPT y DENY no representa
-un porcentaje de aprobacion de QA.
-
-El nuevo script 03 de Mauricio Martinez permanece
-pendiente de implementacion coordinada.
-
-Los dos bloqueos historicos de P1000 requieren
-confirmacion de la naturaleza de las solicitudes.
-
-La configuracion V1 y los permisos IAM requieren
-una nueva verificacion de cierre.
-
-## 10. Referencia del repositorio
-
-Version del repositorio: 04/12/2026.
-
-Commit de referencia:
-
-75f226db948aaa458217b98b99e0ef988f371fc7
-
+David Guzmán  
+Ingeniero de Infraestructura Jr.  
+Equipo SN-2 — ESIT 2026

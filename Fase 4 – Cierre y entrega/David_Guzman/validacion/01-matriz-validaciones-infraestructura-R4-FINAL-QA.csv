@@ -1,0 +1,62 @@
+﻿ID,Componente,Validacion,Resultado,Estado,Tipo,Responsable,Referencia
+INF01,Repositorio,Integridad ZIP actualizado,SHA256 correcto,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF02,Repositorio,Extraccion Fase 4,17 archivos,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF03,Scripts,Comparacion originales Mauricio,3 de 3 identicos,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF04,Scripts,Integridad scripts revisados,2 de 2 verificados,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF05,Respaldos,Integridad paquete R2,SHA256 correcto,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF06,Infraestructura,Integridad respaldos historicos,9 de 9 verificados,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF07,TLS,Validacion certificado y HTTPS,Validacion exitosa,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF08,Cloud Run,Restriccion de ingreso,Verificada previamente,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF09,WAF V2,Estado de prioridades,6 reglas confirmadas tras R3; P900 P1000 P1100 P2000 P2050 y default,PASS,Corte 05/12,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre
+INF10,WAF V2,Fingerprint,Ox4DooRg9cY= posterior al retiro P2100,PASS,Historico,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre
+INF11,WAF V2,Proteccion XSS P900,Bloqueo registrado,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF12,WAF V2,Proteccion SQLi P1000,2 bloqueos registrados,PARCIAL,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF13,WAF V2,Acceso temporal Jhony,26 decisiones ACCEPT,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF14,WAF V2,Retiro P2100,Regla ausente,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF15,WAF V2,Restauracion configuracion,Comparacion previa y posterior correcta,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF16,WAF V2,Default DENY,HTTP 403 confirmado,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF17,Aplicacion,POST comments legitimo,HTTP 201 observado,PASS,Historico,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF18,Evidencias,Integridad registros Jhony,9 de 9 verificados,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF19,Evidencias,Integridad evidencias resumidas,3 de 3 verificados,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF20,Documentacion,README individual,SHA256 correcto,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF21,WAF V1,Comparacion final independiente,V1 comparada antes de R3: diff 0; comparacion posterior no ejecutada,PARCIAL,Cierre,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre
+INF22,Cloud Run,Verificacion final de infraestructura,Revision V2 Ready e imagen verificada,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF23,IAM,Revision permisos temporales,Por ejecutar,PENDIENTE,Cierre,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF24,WAF V2,Refinamiento R05,David implemento R3 de Mauricio: 4 exclusiones confirmadas; caso borde residual; Edwin confirma cuatro exclusiones,PASS,Implementacion,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre; E17; evidencias/06-validaciones-colaborativas/Edwin-Gomez/
+INF25,QA,Reprueba formal Edwin,"Cierre QA comunicado por Edwin: cuatro exclusiones, comentario 201 y SQLi 403 P1000 corroborados en capturas; XSS 403 P900 posterior reportado; captura P900 historica; matriz QA y GitHub reportados",PASS,Cierre QA comunicado,Edwin Gomez (QA formal),E17; evidencias/06-validaciones-colaborativas/Edwin-Gomez/
+INF26,WAF V2,Retiro P2000,P2000 conservada al corte; retiro no ejecutado; sin nuevos cambios GCP,PENDIENTE,Cierre,Infraestructura; condicionado a QA,Matriz R3; evidencia historica referenciada
+INF27,R05,Cierre falso positivo,Mauricio y Edwin: comentario legitimo 201; cierre QA comunicado; caso borde 403 firma 942440 persiste,PARCIAL,Cierre,Mauricio Martinez / Edwin Gomez,Matriz R3; actualizacion segun registro de cierre; E17; evidencias/06-validaciones-colaborativas/Edwin-Gomez/
+INF28,Cloud Run,Comparacion codigo e imagen,7 archivos funcionales identicos,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF29,Aplicacion,Pruebas unitarias,6 de 6 exitosas,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF30,WAF V2,Healthcheck individual,HTTP 200 P2100 ACCEPT,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF31,WAF V2,Comentario legitimo individual,HTTP 201 P2100 ACCEPT,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF32,WAF V2,Retiro acceso temporal David,P2100 ausente y cinco reglas restauradas,PASS,Historico,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre
+INF33,WAF V2,Default DENY post retiro,HTTP 403 P2147483647 DENY,PASS,Actual,David Guzman (registro individual),Matriz R3; evidencia historica referenciada
+INF34,Documentacion,Bitacora sanitizada R2,Integridad y validacion visual correctas,PASS,Historico,David Guzman (registro individual),Matriz R3; actualizacion segun registro de cierre
+INF35,QA Gateway,VM e IP estatica,VM Debian 12; IP 35.254.100.4,PASS,Corte 05/12,David Guzman,DG61
+INF36,QA Gateway,SSH IAP y OS Login,Acceso David confirmado; sudo root,PASS,Corte 05/12,David Guzman,DG61
+INF37,VPC,Firewall entrada,2 reglas: IAP TCP22 y deny resto IPv4; configuracion verificada,PASS,Corte 05/12,David Guzman,DG61
+INF38,VPC,Firewall salida,2 reglas: HTTPS al LB y deny resto IPv4; configuracion verificada,PASS,Corte 05/12,David Guzman,DG61
+INF39,VPC,Restriccion salida,Timeout IP externa y acceso directo Cloud Run; no prueba exhaustiva DNS/IPv6,PASS,Corte 05/12,David Guzman,DG61
+INF40,TLS,Certificado QA,TLS verificado con certificado autofirmado y CA explicita,PASS,Corte 05/12,David Guzman,DG61L
+INF41,WAF V2,Default DENY previo a P2050,HTTP 403 correlacionado antes de autorizacion,PASS,Corte 05/12,David Guzman,DG61
+INF42,WAF V2,P2050,Allow 35.254.100.4/32; otras cinco reglas sin cambios en ese paso,PASS,Corte 05/12,David Guzman,DG61
+INF43,QA Gateway,Healthcheck,HTTP 200 P2050 ACCEPT; log 05:58:27 UTC,PASS,Corte 05/12,David Guzman,DG61L
+INF44,QA Gateway,Comentario legitimo previo R3,HTTP 201 P2050 ACCEPT; log 06:21:17 UTC,PASS,Corte 05/12,David Guzman,DG61L
+INF45,QA Gateway,SQLi GET previo R3,HTTP 403 P1000 DENY firma 942180; log 06:46:41 UTC,PASS,Corte 05/12,David Guzman,DG61L
+INF46,QA Gateway,XSS GET previo R3,HTTP 403 P900 DENY firma 941320; log 07:02:10 UTC,PASS,Corte 05/12,David Guzman,DG61L
+INF47,QA Gateway,Instalacion offline lote B,12 paquetes; autenticidad verificada; sin eliminaciones ni actualizaciones,PASS,Corte 05/12,David Guzman,DG62B
+INF48,QA Gateway,Instalacion offline lote C,19 paquetes; autenticidad verificada; sin eliminaciones ni actualizaciones,PASS,Corte 05/12,David Guzman,DG62C
+INF49,QA Gateway,HTTPie,Healthcheck HTTPS 200 con TLS verificado,PASS,Corte 05/12,David Guzman,DG62C
+INF50,QA Gateway,Pytest,1 prueba healthcheck exitosa,PASS,Corte 05/12,David Guzman,DG62C
+INF51,QA Gateway,ShellCheck,Script de prueba exit 0,PASS,Corte 05/12,David Guzman,DG62C
+INF52,QA Gateway,Bats,1 prueba; 0 fallos,PASS,Corte 05/12,David Guzman,DG62C
+INF53,WAF V2,Respaldo previo R3,YAML y JSON; manifiestos verificados; restauracion no ensayada,PASS,Corte 05/12,David Guzman,DG55D.05
+INF54,WAF V2,Implementacion P1000 R3,4 opt-outs: 942260 942340 942431 942432; deny403; preview false,PASS,Corte 05/12,David Guzman,DG55D.05D
+INF55,WAF V2,Caso borde posterior R3,HTTP 403 P1000 firma 942440; 19:46:36 UTC,PARCIAL,Corte 05/12,Mauricio Martinez,Mauricio 05/12
+INF56,WAF V2,Regresion SQLi posterior R3,HTTP 403 P1000 firma 942180; 19:47:39 UTC,PASS,Corte 05/12,Mauricio Martinez,Mauricio 05/12
+INF57,Aplicacion,Consulta legitima posterior R3,HTTP 201 19:50:43 UTC; sin correlacion Cloud Logging aportada,PASS,Corte 05/12,Mauricio Martinez,Mauricio 05/12
+INF58,QA Gateway,Regresion integral de aislamiento,No ejecutada tras autorizacion P2050 y R3,PENDIENTE,Corte 05/12,David Guzman,DG61L / DG62
+INF59,Documentacion,Bitacora R4 FINAL-QA,SHA256 1/1 verificado localmente; revision visual aprobada,PASS,Corte 05/12,David Guzman,DG63.06C.04
+INF60,Documentacion,Kanban R4 final,SHA256 2/2 verificado localmente en R4-FINAL; FINAL-QA MD verificado y PNG aprobado; manifiesto nuevo pendiente de confirmar,PASS,Corte 05/12,David Guzman,DG63.03
+INF61,Documentacion,Arquitectura R4 final,"SHA256 2/2 verificado; observaciones graficas conservadas en R4-FINAL; MD FINAL-QA actualizado, verificacion local pendiente; diagrama conservado",PASS,Corte 05/12,David Guzman,DG63.04
