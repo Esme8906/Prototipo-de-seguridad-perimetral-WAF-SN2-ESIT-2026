@@ -1,0 +1,70 @@
+
+C:\Users\Administrador>gcloud compute security-policies rules describe 1000 --project="proyecto-7-waf-shield-cloud" --security-policy="waf-shield-policy-v2"
+---
+action: deny(403)
+description: Proteccion SQLi OWASP CRS 3.3 (Opt-out 942260, 942340, 942431, 942432
+  por FP R-05)
+kind: compute#securityPolicyRule
+match:
+  expr:
+    expression: "evaluatePreconfiguredWaf('sqli-v33-stable', {'opt_out_rule_ids':\
+      \ ['owasp-crs-v030301-id942260-sqli', 'owasp-crs-v030301-id942340-sqli', 'owasp-crs-v030301-id942431-sqli',\
+      \ 'owasp-crs-v030301-id942432-sqli']})"
+preview: false
+priority: 1000
+
+C:\Users\Administrador>gcloud compute ssh waf-shield-qa-gateway --project="proyecto-7-waf-shield-cloud" --zone="us-central1-a" --tunnel-through-iap --command="curl -i -s -X POST --cacert /opt/waf-shield-qa/certificados/waf-shield-qa.crt -H 'Content-Type: application/json' -d '{\"author\":\"Carlos O'\''Connor\",\"comment\":\"Hola; quisiera informacion sobre horarios (turno sabatino) -- gracias.\"}' 'https://v2-test.waf-shield.test/comments'"
+HTTP/2 403
+content-type: text/html; charset=UTF-8
+content-length: 134
+via: 1.1 google
+date: Sat, 05 Dec 2026 19:46:36 GMT
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title>403 Forbidden
+C:\Users\Administrador>gcloud compute ssh waf-shield-qa-gateway --project="proyecto-7-waf-shield-cloud" --zone="us-central1-a" --tunnel-through-iap --command="curl -i -s -X POST --cacert /opt/waf-shield-qa/certificados/waf-shield-qa.crt -H 'Content-Type: application/json' -d '{\"author\":\"Attacker\",\"comment\":\"'\'' OR '\''1'\''='\''1\"}' 'https://v2-test.waf-shield.test/comments'"
+HTTP/2 403
+content-type: text/html; charset=UTF-8
+content-length: 134
+via: 1.1 google
+date: Sat, 05 Dec 2026 19:47:39 GMT
+alt-svc: h3=":443"; ma=2592000
+
+<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title>403 Forbidden
+C:\Users\Administrador>gcloud logging read "resource.type=\"http_load_balancer\" AND httpRequest.requestUrl:\"/comments\" AND httpRequest.requestMethod=\"POST\"" --project="proyecto-7-waf-shield-cloud" --limit=2 --format="yaml(timestamp, httpRequest.remoteIp, httpRequest.status, jsonPayload.enforcedSecurityPolicy.priority, jsonPayload.enforcedSecurityPolicy.configuredAction, jsonPayload.enforcedSecurityPolicy.preconfiguredExprIds)"
+---
+httpRequest:
+  remoteIp: 35.254.100.4
+  status: 403
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: DENY
+    preconfiguredExprIds:
+    - owasp-crs-v030301-id942180-sqli
+    priority: 1000
+timestamp: '2026-12-05T19:47:39.835392Z'
+---
+httpRequest:
+  remoteIp: 35.254.100.4
+  status: 403
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: DENY
+    preconfiguredExprIds:
+    - owasp-crs-v030301-id942440-sqli
+    priority: 1000
+timestamp: '2026-12-05T19:46:36.628011Z'
+
+C:\Users\Administrador>gcloud compute ssh waf-shield-qa-gateway --project="proyecto-7-waf-shield-cloud" --zone="us-central1-a" --tunnel-through-iap --command="curl -i -s -X POST --cacert /opt/waf-shield-qa/certificados/waf-shield-qa.crt -H 'Content-Type: application/json' -d '{\"author\":\"Juan Perez\",\"comment\":\"Solicito informacion sobre la carrera de Ingenieria en Sistemas, horarios y requisitos. ¿Tienen turno sabatino?\"}' 'https://v2-test.waf-shield.test/comments'"
+HTTP/2 201
+content-type: application/json; charset=utf-8
+etag: W/"f8-C+cUww+k+SuQN8DBSfzY43IhoYw"
+x-cloud-trace-context: c52ca87a6d4e1a86652d9492d8c45eb0;o=1
+date: Sat, 05 Dec 2026 19:50:43 GMT
+server: Google Frontend
+content-length: 248
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
+{"message":"Consulta registrada temporalmente para demostraci├│n.","entry":{"id":1,"comment":"Solicito informacion sobre la carrera de Ingenieria en Sistemas, horarios y requisitos. ┬┐Tienen turno sabatino?","timestamp":"2026-12-05T19:50:43.645Z"}}
+C:\Users\Administrador>
