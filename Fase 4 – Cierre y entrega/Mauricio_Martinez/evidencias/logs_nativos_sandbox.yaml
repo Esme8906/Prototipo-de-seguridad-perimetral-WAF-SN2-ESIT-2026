@@ -1,0 +1,131 @@
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 45.198.224.125
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:42.855159Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/?id=1'%20OR%20'1'='1
+  status: 429
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: DENY
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_EXCEED
+timestamp: '2026-12-05T23:09:21.461240Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 429
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: DENY
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_EXCEED
+timestamp: '2026-12-05T23:09:21.309742Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:21.249414Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:21.191356Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:21.133359Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:21.072511Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:09:21.000710Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/
+  status: 200
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: THROTTLE
+    name: waf-sandbox-policy-f4
+    outcome: ACCEPT
+    priority: 1000
+    rateLimitAction:
+      key: 34.139.25.202
+      outcome: RATE_LIMIT_THRESHOLD_CONFORM
+timestamp: '2026-12-05T23:08:23.293597Z'
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/favicon.ico
+  status: 404
+timestamp: '2026-12-05T23:06:49.380913Z'

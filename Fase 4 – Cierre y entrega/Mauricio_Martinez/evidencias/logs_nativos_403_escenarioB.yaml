@@ -1,0 +1,13 @@
+---
+httpRequest:
+  requestUrl: http://34.149.23.250/?q=%3Cscript%3Ealert(1)%3C/script%3E
+  status: 403
+jsonPayload:
+  enforcedSecurityPolicy:
+    configuredAction: DENY
+    name: waf-sandbox-policy-f4
+    outcome: DENY
+    preconfiguredExprIds:
+    - owasp-crs-v030301-id942431-sqli
+    priority: 1000
+timestamp: '2026-12-05T23:16:33.883818Z'

@@ -1,0 +1,456 @@
+[
+  {
+    "httpRequest": {
+      "latency": "2.684360s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "128",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "403",
+      "status": 201,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "uk4vrufqp44c0",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_ETAG",
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "ALLOW",
+        "name": "waf-shield-policy-v2",
+        "outcome": "ACCEPT",
+        "priority": 2050
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "response_sent_by_backend"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T20:38:01.523996584Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "INFO",
+    "spanId": "f5570026e8223fb7",
+    "timestamp": "2026-12-05T20:37:58.590315Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/0d488cb2290e69eeb0035bd1f9a50a2e"
+  },
+  {
+    "httpRequest": {
+      "latency": "2.750825s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "211",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "448",
+      "status": 201,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "82h4w4g5jxvg8o",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_ETAG",
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "ALLOW",
+        "name": "waf-shield-policy-v2",
+        "outcome": "ACCEPT",
+        "priority": 2050
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "response_sent_by_backend"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T19:50:44.266198881Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "INFO",
+    "spanId": "30dba39c4633dfe7",
+    "timestamp": "2026-12-05T19:50:40.920235Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/c52ca87a6d4e1a86652d9492d8c45eb0"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.007534s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "107",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "241",
+      "status": 403,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "qnaa68f31harg",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "DENY",
+        "name": "waf-shield-policy-v2",
+        "outcome": "DENY",
+        "preconfiguredExprIds": [
+          "owasp-crs-v030301-id942180-sqli"
+        ],
+        "priority": 1000
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "body_denied_by_security_policy"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T19:47:40.376148315Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "WARNING",
+    "spanId": "fb92c0ba60f6c8f3",
+    "timestamp": "2026-12-05T19:47:39.835392Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/fcf82c8a6a659ed3f0a309355ea5c7f5"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.007265s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "173",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "260",
+      "status": 403,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "lnn56xfh6u3l0",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "DENY",
+        "name": "waf-shield-policy-v2",
+        "outcome": "DENY",
+        "preconfiguredExprIds": [
+          "owasp-crs-v030301-id942440-sqli"
+        ],
+        "priority": 1000
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "body_denied_by_security_policy"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T19:46:37.271948265Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "WARNING",
+    "spanId": "cebd9723d969475b",
+    "timestamp": "2026-12-05T19:46:36.628011Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/55207d4b1bbd9290dfbecdd86b0dc5ea"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.005619s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "173",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "260",
+      "status": 403,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "9hwalng2nztxz7",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "DENY",
+        "name": "waf-shield-policy-v2",
+        "outcome": "DENY",
+        "preconfiguredExprIds": [
+          "owasp-crs-v030301-id942432-sqli"
+        ],
+        "priority": 1000
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "body_denied_by_security_policy"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T18:31:17.633325571Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "WARNING",
+    "spanId": "c131bc3a86fe4497",
+    "timestamp": "2026-12-05T18:31:16.812342Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/a3a2ab4bda4ccc9d339db1c9c15a017b"
+  },
+  {
+    "httpRequest": {
+      "latency": "2.907403s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "192",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "439",
+      "status": 201,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "1fn6v7hg3lghwkz",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_ETAG",
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "ALLOW",
+        "name": "waf-shield-policy-v2",
+        "outcome": "ACCEPT",
+        "priority": 2050
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "response_sent_by_backend"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T18:25:11.660902988Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "INFO",
+    "spanId": "6d55f201dc084c75",
+    "timestamp": "2026-12-05T18:25:07.899740Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/6b47af31cbce056136253af8458dc3ad"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.047360s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "128",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "405",
+      "status": 201,
+      "userAgent": "curl/7.88.1"
+    },
+    "insertId": "1l7rn0gfkf95fi",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_ETAG",
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "ALLOW",
+        "name": "waf-shield-policy-v2",
+        "outcome": "ACCEPT",
+        "priority": 2050
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "response_sent_by_backend"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T15:44:24.095696042Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "INFO",
+    "spanId": "67b07afe07da0745",
+    "timestamp": "2026-12-05T15:44:23.589197Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/223ecf55f17285f668b9ddcb69b52e64"
+  },
+  {
+    "httpRequest": {
+      "latency": "3.060816s",
+      "protocol": "h2",
+      "remoteIp": "35.254.100.4",
+      "requestMethod": "POST",
+      "requestSize": "172",
+      "requestUrl": "https://v2-test.waf-shield.test/comments",
+      "responseSize": "405",
+      "status": 201,
+      "userAgent": "SN2-DG61-R05-LEGIT-20261205T062111Z"
+    },
+    "insertId": "sw6kiyg5pxjode",
+    "jsonPayload": {
+      "@type": "type.googleapis.com/google.cloud.loadbalancing.type.LoadBalancerLogEntry",
+      "backendTargetProjectNumber": "projects/20218323564",
+      "cacheDecision": [
+        "RESPONSE_HAS_ETAG",
+        "RESPONSE_HAS_CONTENT_TYPE",
+        "CACHE_MODE_USE_ORIGIN_HEADERS"
+      ],
+      "enforcedSecurityPolicy": {
+        "configuredAction": "ALLOW",
+        "name": "waf-shield-policy-v2",
+        "outcome": "ACCEPT",
+        "priority": 2050
+      },
+      "remoteIp": "35.254.100.4",
+      "securityPolicyRequestData": {
+        "remoteIpInfo": {
+          "asn": 15169,
+          "regionCode": "US"
+        },
+        "tlsJa3Fingerprint": "0149f47eabf9a20d0893e2a44e5a6323",
+        "tlsJa4Fingerprint": "t13d3112h2_e8f1e7e78f70_b26ce05bbdd6"
+      },
+      "statusDetails": "response_sent_by_backend"
+    },
+    "logName": "projects/proyecto-7-waf-shield-cloud/logs/requests",
+    "receiveTimestamp": "2026-12-05T06:21:21.132397853Z",
+    "resource": {
+      "labels": {
+        "backend_service_name": "waf-shield-backend-v2",
+        "forwarding_rule_name": "waf-shield-https-rule",
+        "project_id": "proyecto-7-waf-shield-cloud",
+        "target_proxy_name": "waf-shield-https-proxy",
+        "url_map_name": "waf-shield-url-map",
+        "zone": "global"
+      },
+      "type": "http_load_balancer"
+    },
+    "severity": "INFO",
+    "spanId": "e45c5d1c2d390d57",
+    "timestamp": "2026-12-05T06:21:17.270002Z",
+    "trace": "projects/proyecto-7-waf-shield-cloud/traces/a25544bc428aa708347c742710b6565b"
+  }
+]

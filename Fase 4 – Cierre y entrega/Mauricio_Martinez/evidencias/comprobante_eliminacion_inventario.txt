@@ -1,0 +1,10 @@
+=== INVENTARIO FINAL DE RECURSOS (COMPROBANTE DE ELIMINACION) ===
+Proyecto: waf-shield-esit-sn2-2026 | Fecha UTC: 2026-12-05T23:37:41Z
+--- Servicios Cloud Run ---
+Listed 0 items.
+--- Politicas Cloud Armor ---
+Listed 0 items.
+--- Forwarding Rules ---
+Listed 0 items.
+--- IPs Estaticas ---
+Listed 0 items.
