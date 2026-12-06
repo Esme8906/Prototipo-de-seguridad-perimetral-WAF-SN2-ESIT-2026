@@ -33,7 +33,7 @@ Para el desarrollo de este prototipo y de acuerdo con el análisis técnico del 
 - Fase 1 – Análisis del entorno, riesgos y diseño de la solución
 - Fase 2 – Implementación y Configuración del WAF
 - Fase 3 – Validación de seguridad, pruebas de tráfico y refinamiento
-- - Fase 4 – Cierre y entrega (`David_Guzman`, `Edwin_Gomez`, `Jhony_Jimenez`, `Julissa_Giron`, `Mauricio_Martinez`) 
+- Fase 4 – Cierre y entrega (`David_Guzman`, `Edwin_Gomez`, `Jhony_Jimenez`, `Julissa_Giron`, `Mauricio_Martinez`) 
 
 ## 6. Avances por fase
 
